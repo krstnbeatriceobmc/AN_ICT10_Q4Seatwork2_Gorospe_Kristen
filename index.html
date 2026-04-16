@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classmate System</title>
+
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: "Sora", sans-serif;
+            background-image: url(gg.png);     
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .header {
+            background: #709ec6;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin: 20px auto;
+            width: 900px;
+            border-radius: 10px;
+            font-size: 30px;
+        }
+        .navbar-custom{
+            background: linear-gradient(to right, #ffffff, #ffffff);
+        }
+        .navbar-brand, .nav-link{
+            font-family: "Literata", serif;
+            color: #436685 !important;
+            font-weight: 500;
+        }
+        .nav-link:hover{
+            color: #5e5e5e !important;
+        }
+
+        .section {
+            background: white;
+            padding: 30px;
+            margin: 20px auto;
+            width: 900px;
+            border-radius: 10px;
+        }
+
+        input, button {
+            padding: 8px;
+            margin: 5px;
+        }
+
+        button {
+            background: #709ec6;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-custom px-5">
+  <div class="container-fluid">
+    <a class="navbar-brand" style="font-size:30px;   font-family: 'Literata', serif;
+ font-weight:500;">
+      UNIVERSITY OF CELESTIAL DOMINION
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav me-3">
+        <li class="nav-item"><a class="nav-link" href="index.html" target="_blank">CLASSMATE LIST</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html" target="_blank">TBA</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html" target="_blank">TBA</a></li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+        <button class="btn btn-outline-dark" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<div class="header">
+    <b><i>Grade 10 Classmates System</i></b>
+</div>
+
+<div class="section text-center">
+
+    <h4><i>Add Classmate</i></h4>
+
+    <input type="text" id="name" placeholder="Name">
+    <input type="text" id="section" placeholder="Section">
+    <input type="text" id="subject" placeholder="Favorite Subject">
+
+    <br>
+    <button py-click="add_classmate">Add Classmate</button>
+
+    <hr>
+
+    <h4><i>Available Sections</i></h4>
+    <p>
+    <span style="display:inline-block; width:120px;">10 Mondstadt</span>
+    <span style="display:inline-block; width:120px;">10 Liyue</span>
+    </p>
+    <p>
+    <span style="display:inline-block; width:120px;">10 Inazuma</span>
+    <span style="display:inline-block; width:120px;">10 Sumeru</span>
+    </p>
+    <p>
+    <span style="display:inline-block; width:120px;">10 Fontaine</span>
+    <span style="display:inline-block; width:120px;">10 Natlan</span>
+    </p>
+    <p>
+    <span style="display:inline-block; width:120px;">10 Nod Krai</span>
+    <span style="display:inline-block; width:120px;">10 Snezhnaya</span>
+    </p>
+    
+    <hr>
+
+    <h4><i>Classmate List</i></h4>
+    <div id="output"></div>
+
+</div>
+
+<py-script src="main.py"></py-script>
+
+</body>
+</html>
